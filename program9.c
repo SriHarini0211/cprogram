@@ -1,0 +1,2 @@
+#include <stdio.h>
+int main(){ printf("Welcome to C\nLet's start coding\n"); return 0; }
